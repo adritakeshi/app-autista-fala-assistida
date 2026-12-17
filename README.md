@@ -1,15 +1,27 @@
 # AAC Pro
 
-Projeto full stack em Next.js para comunicação alternativa e aumentativa.
+Plataforma web de Comunicação Aumentativa e Alternativa (CAA) para apoiar a criação de recursos de comunicação e o acompanhamento de atividades. O projeto reúne quadros de comunicação, rotinas visuais e recursos relacionados aos níveis PECS.
 
-## Stack
-- Next.js 15
-- TypeScript
-- Prisma + SQLite
+## Funcionalidades
+
+- Perfis e quadros de comunicação
+- Rotinas visuais e níveis PECS
+- Relatórios clínicos e suporte a imagens
+- Estrutura preparada para instalação como PWA e evolução de recursos offline
+
+## Tecnologias
+
+- Next.js 15, React 19 e TypeScript
+- Prisma com SQLite
 - Tailwind CSS
 - PWA
 
-## Como executar
+## Requisitos
+
+- Node.js e npm
+
+## Executar localmente
+
 ```bash
 cp .env.example .env
 npm install
@@ -19,16 +31,10 @@ npm run seed
 npm run dev
 ```
 
-## Módulos
-- Perfis
-- Quadro AAC
-- Níveis PECS
-- Rotinas visuais
-- Relatórios clínicos
-- Uploads de imagens reais
-- Base para offline/PWA
+A aplicação estará disponível no endereço local exibido pelo Next.js. O arquivo `.env` é apenas local: mantenha-o fora do Git e use `.env.example` como referência.
 
 ## Documentação
-- `docs/DOCUMENTATION.md`
-- `docs/ARCHITECTURE.md`
-- `docs/API.md`
+
+- `docs/DOCUMENTATION.md` — visão geral e uso
+- `docs/ARCHITECTURE.md` — arquitetura
+- `docs/API.md` — endpoints e contratos
